@@ -1,6 +1,7 @@
 /* Start navbar and home page */
 
-html, body {
+html,
+body {
     max-width: 100%;
     overflow-x: hidden;
 }
@@ -105,11 +106,12 @@ nav li button {
     background-color: #ffae42 !important;
 }
 
+
 /*End navbar and home page*/
 
 .container {
     width: 1170px;
-    margin: auto
+    margin: auto;
 }
 
 .container.row.col-xl-4 i {
@@ -225,7 +227,7 @@ i:hover {
     margin: 10px;
     padding: 10px 20px;
     font-weight: 600;
-    font-family: 'Courier New', Courier, monospace;
+    font-family: "Courier New", Courier, monospace;
 }
 
 .BookButton {
@@ -272,6 +274,6 @@ i:hover {
 .hotel {
     margin: auto;
     width: 20%;
-    border: 5px solid #FFFF00;
+    border: 5px solid #ffff00;
     padding: 10px;
 }
